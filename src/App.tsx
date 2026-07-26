@@ -122,7 +122,7 @@ export default function App() {
   return (
     <div className="crt">
       <header className="crt-bar">
-        <a href="https://ai-class-summer.vercel.app/portfolio" className="crt-back">
+        <a href="https://themakerscamp.com/portfolio" className="crt-back">
           [ &lt; PORTFOLIO ]
         </a>
         <span className="crt-status">
@@ -198,7 +198,7 @@ export default function App() {
 
       <footer className="crt-foot">
         <p>// this work was made by AI ・ 你的孩子也能做出自己的版本</p>
-        <a href="https://ai-class-summer.vercel.app/#register" className="crt-cta">
+        <a href="https://themakerscamp.com/#register" className="crt-cta">
           AI 造物營 →
         </a>
       </footer>
